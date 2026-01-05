@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+test_images/
+2.0.50/
+adv.py
+dist.py
+image.png
+imageadv.dst
+imageadv.png
+input.png
+input.svg
+svt_dst.py
+tst.py
+
+

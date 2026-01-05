@@ -1,0 +1,11 @@
+# Production Embroidery Digitizer v12.0
+# Professional embroidery settings
+
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+opencv-python-headless>=4.9.0
+numpy>=1.24.0
+Pillow>=10.0.0
+pyembroidery>=1.4.36
+scikit-learn>=1.3.0
